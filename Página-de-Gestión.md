@@ -1,6 +1,6 @@
 # Página de Gestión, gestión.jsp
 
-Al insertar correctamente los datos de usuario, redirige directamente a la página de gestión. En esta también se incluye un menú para poder navegar a otras páginas que muestran el listado de canciones, películas y series de todos los usuarios.
+Al insertar correctamente los datos de usuario, redirige directamente a la página de gestión. En esta también se incluye un menú para poder navegar a otras páginas que muestran el listado de canciones, películas y series de todos los usuarios. En el mismo menú se incluye también un apartado de Cerrar Sesión que está vinculado a su propio Servlet.
 
 En esta página se ha realizado un CRUD, es decir:
 * Hay 3 formularios para añadir nuevos datos a cada una de las categorías. (CREATE)
