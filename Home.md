@@ -2,7 +2,7 @@
 
 ## Resumen del proyecto
 
-* Stack: Java EE (Servlets/JSP), JDBC (o JPA), HTML/CSS
+* Stack: Java EE (Servlets/JSP), JDBC, HTML/CSS
 * Funcionalidad principal:
 > 1. Página de login **index.jsp**.
 > 1. Validación de usuario y contraseña.
